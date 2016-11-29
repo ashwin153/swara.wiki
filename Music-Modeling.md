@@ -1,0 +1,1 @@
+Explanation of musical data structures, and musical I/O.
